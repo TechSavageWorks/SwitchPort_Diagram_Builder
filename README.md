@@ -57,38 +57,85 @@ Switchport Diagram Builder is for network technicians who need accurate, printab
 
 Current application output generated from fictional switch configurations.
 
-<table>
-  <tr>
-    <td width="50%" align="center"><b>Port map of a five-member stack: native, tagged and voice VLANs, LAGs and the VLAN key</b><br><img src="docs/images/port-map-stack.png" alt="Port map sheet for a five-member switch stack"></td>
-    <td width="50%" align="center"><b>Modular chassis with per-slot modules and VLAN membership</b><br><img src="docs/images/port-map-chassis.png" alt="Port map sheet for a modular chassis switch"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Paste a configuration into the workspace</b><br><img src="docs/images/paste-configuration.png" alt="Paste a configuration into the workspace"></td>
-    <td align="center"><b>Import Auvik reports or saved CLI outputs alongside a configuration</b><br><img src="docs/images/supplementary-data.png" alt="Supplementary data dialog with fictional Auvik and command captures"></td>
-  </tr>
-</table>
+<details>
+<summary>Port map of a five-member stack: native, tagged and voice VLANs, LAGs and the VLAN key</summary>
+
+<img src="docs/images/port-map-stack.png" alt="Port map sheet for a five-member switch stack">
+
+</details>
+
+<details>
+<summary>Modular chassis with per-slot modules and VLAN membership</summary>
+
+<img src="docs/images/port-map-chassis.png" alt="Port map sheet for a modular chassis switch">
+
+</details>
+
+<details>
+<summary>Paste a configuration into the workspace</summary>
+
+<img src="docs/images/paste-configuration.png" alt="Paste a configuration into the workspace">
+
+</details>
+
+<details>
+<summary>Import Auvik reports or saved CLI outputs alongside a configuration</summary>
+
+<img src="docs/images/supplementary-data.png" alt="Supplementary data dialog with fictional Auvik and command captures">
+
+</details>
 
 <details>
 <summary><b>More screenshots</b></summary>
 
-<table>
-  <tr>
-    <td width="50%" align="center"><b>Eight-member stack on one sheet</b><br><img src="docs/images/port-map-large-stack.png" alt="Port map sheet for an eight-member switch stack"></td>
-    <td width="50%" align="center"><b>Port inventory table with full tagged-VLAN lists</b><br><img src="docs/images/port-inventory.png" alt="Port inventory table page"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Validation warning kept visible beside valid configurations</b><br><img src="docs/images/validation-warning.png" alt="Validation warning kept visible beside valid configurations"></td>
-    <td align="center"><b>Workspace output name and shared-sheet report title</b><br><img src="docs/images/workspace-name.png" alt="Workspace output name and shared-sheet report title"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Per-slot module selection</b><br><img src="docs/images/device-details.png" alt="Per-slot module selection"></td>
-    <td align="center"><b>Independent details for each stack member</b><br><img src="docs/images/stack-device-details.png" alt="Independent details for each stack member"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Application updates</b><br><img src="docs/images/updates.png" alt="Application updates"></td>
-    <td></td>
-  </tr>
-</table>
+<details>
+<summary>Eight-member stack on one sheet</summary>
+
+<img src="docs/images/port-map-large-stack.png" alt="Port map sheet for an eight-member switch stack">
+
+</details>
+
+<details>
+<summary>Port inventory table with full tagged-VLAN lists</summary>
+
+<img src="docs/images/port-inventory.png" alt="Port inventory table page">
+
+</details>
+
+<details>
+<summary>Validation warning kept visible beside valid configurations</summary>
+
+<img src="docs/images/validation-warning.png" alt="Validation warning kept visible beside valid configurations">
+
+</details>
+
+<details>
+<summary>Workspace output name and shared-sheet report title</summary>
+
+<img src="docs/images/workspace-name.png" alt="Workspace output name and shared-sheet report title">
+
+</details>
+
+<details>
+<summary>Per-slot module selection</summary>
+
+<img src="docs/images/device-details.png" alt="Per-slot module selection">
+
+</details>
+
+<details>
+<summary>Independent details for each stack member</summary>
+
+<img src="docs/images/stack-device-details.png" alt="Independent details for each stack member">
+
+</details>
+
+<details>
+<summary>Application updates</summary>
+
+<img src="docs/images/updates.png" alt="Application updates">
+
+</details>
 </details>
 
 ## Download
